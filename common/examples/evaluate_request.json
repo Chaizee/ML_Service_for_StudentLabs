@@ -1,17 +1,39 @@
 {
     "criteria": {
-        "criteria": [
+        "criterias": [
             {
                 "id": 1,
-                "name": "Сформулирована цель работы",
-                "max_sore": 5,
-                "subcriteria": []
+                "name": "Раскрыта цель работы",
+                "max_score": 2,
+                "scorings": [
+                    {
+                        "subcriteria": "Цель не сформирована",
+                        "score": 0
+                    },
+                    {
+                        "subcriteria": "Цель сформированна но не раскрыта",
+                        "score": 1
+                    },
+                    {
+                        "subcriteria": "Цель сформированна и раскрыта",
+                        "score": 2
+                    }
+                ]
             },
             {
                 "id": 2,
                 "name": "Описана актуальность",
-                "max_sore": 5,
-                "subcriteria": []
+                "max_score": 1,
+                "scorings": [
+                    {
+                        "subcriteria": "Актуальность не раскрыта",
+                        "score": 0
+                    },
+                    {
+                        "subcriteria": "Актуальность раскрыта",
+                        "score": 1
+                    }
+                ]
             }
         ]
     },

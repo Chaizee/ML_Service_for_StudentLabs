@@ -1,0 +1,17 @@
+{
+    "scores": [
+        {
+            "id": 1,
+            "score": 2
+        },
+        {
+            "id": 2,
+            "score": 1
+        },
+        {
+            "id": 3,
+            "score": 4
+        }
+    ],
+    "total_score": 7
+}

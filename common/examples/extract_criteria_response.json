@@ -1,0 +1,31 @@
+{
+    "criteria": {
+        "criterias": [
+            {
+                "id": 1,
+                "name": "Раскрыта цель работы",
+                "max_score": 2,
+                "scorings": [
+                    {"subcriteria": "Цель не сформирована", "score": 0},
+                    {"subcriteria": "Цель сформирована, но не раскрыта", "score": 1},
+                    {"subcriteria": "Цель сформирована и раскрыта", "score": 2}
+                ]
+            },
+            {
+                "id": 2,
+                "name": "Описана актуальность",
+                "max_score": 1,
+                "scorings": [
+                    {"subcriteria": "Актуальность не раскрыта", "score": 0},
+                    {"subcriteria": "Актуальность раскрыта", "score": 1}
+                ]
+            },
+            {
+                "id": 3,
+                "name": "Качество оформления",
+                "max_score": 5,
+                "scorings": []
+            }
+        ]
+    }
+}
