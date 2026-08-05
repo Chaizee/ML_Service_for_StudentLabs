@@ -4,7 +4,7 @@ from providers.gigachat import GigaChatProvider
 from providers.mock import MockProvider
 
 def create_provider(settings: Settings) -> ModelProvider:
-    match settings.provider:
+    match settings.ml_provider:
         case "gigachat":
             if not settings.gigachat_credentials:
                 raise ValueError("GIGACHAT_CREDENTIALS required for gigacaht provider")
@@ -12,4 +12,4 @@ def create_provider(settings: Settings) -> ModelProvider:
         case "mock":
             return MockProvider()
         case _:
-            raise ValueError(f"Unknown ML_PROVIDER: {settings.provider}")
+            raise ValueError(f"Unknown ML_PROVIDER: {settings.ml_provider}")

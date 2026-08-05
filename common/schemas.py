@@ -3,7 +3,7 @@ from __future__ import annotations
 from pydantic import BaseModel, Field, model_validator
 
 class Scoring(BaseModel):
-    name: str
+    subcriteria: str
     score: int = Field(ge=0)
 
 class Criterion(BaseModel):
